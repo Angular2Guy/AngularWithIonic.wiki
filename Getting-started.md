@@ -1,12 +1,15 @@
 ### Ionic Setup
 
 To install the Ionic-Cli execute: npm install -g ionic cordova
+
 That installs the ionic command for the command line and its cordova dependencies.
 
 ### Project Setup
 
 To install the npm dependencies execute: ionic -> Type Y for the question if the deps should be installed.
+
 To run the project locally execute: ionic serve
+
 That will run the app as web application on port 8100.
 
 ### Testing on the Smartphone (Android)
